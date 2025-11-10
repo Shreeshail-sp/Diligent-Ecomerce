@@ -1,0 +1,9 @@
+# Ignore build, env and dependencies 
+node_modules/ 
+.next/ 
+.env 
+.env.local 
+out/ 
+dist/ 
+npm-debug.log* 
+yarn-debug.log* 
